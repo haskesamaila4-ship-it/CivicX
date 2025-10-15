@@ -1,0 +1,14 @@
+import { describe, expect, it } from "vitest";
+
+const accounts = simnet.getAccounts();
+const address1 = accounts.get("wallet_1")!;
+
+/*
+  Basic tests for WaterSave water conservation tokens
+*/
+
+describe("WaterSave Water Conservation System", () => {
+  it("ensures simnet is well initialised", () => {
+    expect(simnet.blockHeight).toBeDefined();
+  });
+});
